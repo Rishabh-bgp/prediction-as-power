@@ -467,6 +467,8 @@ Yes, under MIT, with the copyright notice retained.
 
 ## 24. Citation
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 ```
 Aryan, R. (2026). Prediction as Power: Artificial Intelligence, Wind,
 and the Ordering of European Electricity Markets. Working paper,
