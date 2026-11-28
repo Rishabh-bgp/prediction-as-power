@@ -8,7 +8,7 @@
 
 An open working paper on how artificial-intelligence wind forecasts re-order coupled European electricity markets.
 
-**Author.** Rishabh Aryan  
+**Author.** Er. Rishabh Aryan  
 **Programme.** M.Tech (Artificial Intelligence and Data Science)  
 **Department.** Computer Science and Engineering  
 **Institution.** Indian Institute of Information Technology, Bhagalpur (Bihar), India  
@@ -510,7 +510,7 @@ No credentials are stored in this repository. Do not commit Transparency Platfor
 
 ## 28. Contact and correspondence
 
-Rishabh Aryan  
+Er. Rishabh Aryan  
 Indian Institute of Information Technology, Bhagalpur  
 [rishabh.250201011@iiitbh.ac.in](mailto:rishabh.250201011@iiitbh.ac.in)  
 ORCID: [0009-0004-7595-9440](https://orcid.org/0009-0004-7595-9440)
