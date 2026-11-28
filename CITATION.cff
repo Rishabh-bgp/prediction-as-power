@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 title: "Prediction as Power: Artificial Intelligence, Wind, and the Ordering of European Electricity Markets"
 message: If you use this manuscript, please cite it as below.
-type: manuscript
 authors:
   - family-names: Aryan
     given-names: Rishabh
@@ -23,4 +22,7 @@ keywords:
 references:
   - type: website
     title: "Rishabh Aryan · Scholar Profile"
+    authors:
+      - family-names: Aryan
+        given-names: Rishabh
     url: "https://rishabh-bgp.github.io/scholar-profile/"
